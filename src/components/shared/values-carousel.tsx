@@ -5,6 +5,7 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { values, valuesSection } from "@/lib/content";
 import { cn } from "@/lib/utils";
+import { ValueIcon } from "@/components/shared/value-icon";
 
 const GAP = 12; // 카드 사이 간격(px). 아래 gap-3과 같아요.
 
@@ -47,7 +48,8 @@ export function ValuesCarousel() {
             className="w-[82%] shrink-0 snap-start"
           >
             <div className="flex h-full flex-col gap-2 rounded-xl border bg-card p-6">
-              <p className="text-xl font-semibold">{value.name}</p>
+              <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent text-foreground"><ValueIcon name={value.name} className="size-6" /></span>
+              <p className="mt-2 text-xl font-semibold">{value.name}</p>
               <p className="text-sm text-muted-foreground">
                 {value.label} · {value.summary}
               </p>

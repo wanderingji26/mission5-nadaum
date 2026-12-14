@@ -74,9 +74,9 @@ export function EmailSignupForm({ id }: EmailSignupFormProps) {
             setEmail(event.target.value);
             if (error) setError(""); // 다시 입력하면 안내 문구를 지워요
           }}
-          className="h-11 bg-card"
+          className="h-12 bg-card"
         />
-        <Button type="submit" size="lg" className="h-11">
+        <Button type="submit" size="lg" className="h-12">
           {emailForm.submit}
         </Button>
       </div>

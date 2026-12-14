@@ -21,12 +21,13 @@ src/
   app/
     layout.tsx        # 메타데이터, <html lang="ko">
     page.tsx          # 섹션을 기획안 순서대로 조립만 해요
-    globals.css       # 디자인 토큰(색, 모서리), Tailwind 테마
+    globals.css       # 디자인 토큰(색, 모서리), Tailwind 테마. 기존 Nadaum 앱 tokens.css와 같은 값
+    icon.svg          # 파비콘: 기존 Nadaum 앱과 같은 잎 로고
   components/
     ui/               # shadcn/ui 원본 컴포넌트 (button, card, input, label). 직접 고치기보다 감싸서 써요
     layout/           # site-header, mobile-menu, site-footer
     sections/         # 섹션 1개 = 파일 1개 (hero, problem, values, flow, benefits, final-cta)
-    shared/           # 여러 섹션이 같이 쓰는 컴포넌트 (section 래퍼, email-signup-form, info-card, value-card, values-carousel)
+    shared/           # 여러 섹션이 같이 쓰는 컴포넌트 (section 래퍼, email-signup-form, info-card, value-card, values-carousel, value-icon)
   lib/
     content.ts        # 모든 문구와 데이터. 문구 수정은 여기서만
     utils.ts          # cn() 헬퍼
@@ -46,6 +47,8 @@ src/
 
 ## 디자인 원칙
 - 따뜻하고 차분한 톤. 배경은 오프화이트 `#FAF9F6`.
+- 색·모서리·글꼴은 기존 Nadaum 앱(nadaum-app)과 맞춰요: 네이비 #263D52 글자·버튼, 세이지 포인트, 카드 모서리 20px, 버튼·입력칸 14px, 누르는 곳 최소 48px.
+- 가치 아이콘(value-icon)은 앱의 선 아이콘을 그대로 옮긴 것이라, 그 안의 색 코드는 예외로 둬요.
 - 색은 `globals.css`의 변수(`bg-background`, `text-muted-foreground`, `bg-primary` 등)만 쓰고, 컴포넌트에 색 코드를 직접 쓰지 않아요.
 - 섹션 여백과 제목은 `shared/section.tsx`로 통일해요.
 - 모서리는 `rounded-xl`(카드), 버튼은 shadcn 기본값.

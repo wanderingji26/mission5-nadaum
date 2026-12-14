@@ -3,27 +3,33 @@
 
 @custom-variant dark (&:is(.dark *));
 
-/* Nadaum 디자인 토큰: 따뜻하고 차분한 톤, 오프화이트 배경 (#FAF9F6) */
+/* Nadaum 디자인 토큰: 기존 Nadaum 앱(nadaum-app)의 tokens.css와 같은 값을 써요.
+   네이비 글자·버튼, 세이지(초록) 포인트, 테라코타는 18px 이상 굵은 글자에만 */
 :root {
-  --radius: 0.75rem;
+  --radius: 0.875rem; /* 버튼·입력칸 14px, 카드 20px */
   --background: #faf9f6;
-  --foreground: oklch(0.21 0.006 56);
-  --card: #ffffff;
-  --card-foreground: oklch(0.21 0.006 56);
-  --popover: #ffffff;
-  --popover-foreground: oklch(0.21 0.006 56);
-  --primary: oklch(0.3 0.02 56);
-  --primary-foreground: #faf9f6;
-  --secondary: oklch(0.95 0.008 75);
-  --secondary-foreground: oklch(0.3 0.02 56);
-  --muted: oklch(0.95 0.008 75);
-  --muted-foreground: oklch(0.52 0.012 60);
-  --accent: oklch(0.93 0.02 70);
-  --accent-foreground: oklch(0.3 0.02 56);
-  --destructive: oklch(0.577 0.245 27.325);
-  --border: oklch(0.9 0.008 70);
-  --input: oklch(0.9 0.008 70);
-  --ring: oklch(0.6 0.02 60);
+  --foreground: #263d52;
+  --card: #fffdfa;
+  --card-foreground: #263d52;
+  --popover: #fffdfa;
+  --popover-foreground: #263d52;
+  --primary: #263d52;
+  --primary-foreground: #ffffff;
+  --secondary: #e9eee6;
+  --secondary-foreground: #263d52;
+  --muted: #e9eee6;
+  --muted-foreground: #5e6b76;
+  --accent: #e9eee6;
+  --accent-foreground: #52725e;
+  --destructive: #b3402a;
+  --border: #e9e1d4;
+  --input: #e9e1d4;
+  --ring: #52725e;
+  --sage: #a8b7a2;
+  --sage-deep: #52725e;
+  --terracotta: #b96a51;
+  --terracotta-tint: #f6e9e3;
+  --sun: #f2d78f;
 }
 
 @theme inline {
@@ -49,7 +55,11 @@
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
-  --radius-xl: calc(var(--radius) + 4px);
+  --radius-xl: calc(var(--radius) + 6px);
+  --color-sage: var(--sage);
+  --color-sage-deep: var(--sage-deep);
+  --color-terracotta: var(--terracotta);
+  --color-terracotta-tint: var(--terracotta-tint);
 }
 
 @layer base {
@@ -61,5 +71,10 @@
   }
   body {
     @apply bg-background text-foreground font-sans;
+    word-break: keep-all;
+  }
+  :focus-visible {
+    outline: 3px solid var(--sage-deep);
+    outline-offset: 2px;
   }
 }

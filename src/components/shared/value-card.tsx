@@ -4,6 +4,7 @@ import { useId, useState } from "react";
 import { ChevronDown } from "lucide-react";
 import type { ValueCard as ValueCardData } from "@/lib/content";
 import { cn } from "@/lib/utils";
+import { ValueIcon } from "@/components/shared/value-icon";
 
 // 선택 인터랙션: 가치 카드 펼치기. 카드(버튼)를 누르면 설명이 열리고, 다시 누르면 닫혀요.
 export function ValueCard({ name, label, summary, description }: ValueCardData) {
@@ -19,10 +20,13 @@ export function ValueCard({ name, label, summary, description }: ValueCardData) 
         onClick={() => setOpen((prev) => !prev)}
         className="flex w-full items-start justify-between gap-4 rounded-xl p-6 text-left outline-none focus-visible:ring-[3px] focus-visible:ring-ring/50"
       >
-        <span className="flex flex-col gap-1">
+        <span className="flex items-start gap-4">
+          <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent text-foreground"><ValueIcon name={name} className="size-6" /></span>
+          <span className="flex flex-col gap-1">
           <span className="text-lg font-semibold">{name}</span>
           <span className="text-sm text-muted-foreground">
             {label} · {summary}
+          </span>
           </span>
         </span>
         <ChevronDown
