@@ -35,7 +35,7 @@ export const header = {
 
 // 2. 히어로
 export const hero = {
-  eyebrow: "수지 웰치 『어떻게 나를 만들 것인가』의 가치관 도구로",
+  tagline: "A Little Closer to Myself", // 기존 앱 홈 화면과 같은 한 줄
   headline: "나를 알아가는 시간, 나답게 살아가는 하루",
   subcopy: "나답게 사는 기준을 세우고, 매일 그 기준으로 하루를 돌아봐요.",
   secondaryCta: "어떻게 진행되나요?",

@@ -12,13 +12,15 @@ export function ValuesSection() {
       id="values"
       title={valuesSection.title}
       description={valuesSection.description}
-      className="bg-secondary/50"
     >
       <ValuesCarousel />
       <ul className="hidden items-start gap-4 md:grid md:grid-cols-3">
-        {values.map((value) => (
+        {values.map((value, index) => (
           <li key={value.name}>
-            <ValueCard {...value} />
+            <ValueCard
+              {...value}
+              tone={index % 2 === 0 ? "sage" : "terracotta"}
+            />
           </li>
         ))}
       </ul>

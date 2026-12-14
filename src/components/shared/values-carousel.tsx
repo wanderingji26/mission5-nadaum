@@ -47,13 +47,22 @@ export function ValuesCarousel() {
             aria-label={`${index + 1} / ${values.length}`}
             className="w-[82%] shrink-0 snap-start"
           >
-            <div className="flex h-full flex-col gap-2 rounded-xl border bg-card p-6">
-              <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent text-foreground"><ValueIcon name={value.name} className="size-6" /></span>
+            <div
+              className={cn(
+                "flex h-full flex-col gap-2 rounded-2xl p-5",
+                index % 2 === 0 ? "bg-secondary" : "bg-terracotta-tint",
+              )}
+            >
+              <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-card text-foreground">
+                <ValueIcon name={value.name} className="size-6" />
+              </span>
               <p className="mt-2 text-xl font-semibold">{value.label}</p>
               <p className="text-sm text-muted-foreground">
                 {value.name} · {value.summary}
               </p>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{value.description}</p>
+              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                {value.description}
+              </p>
             </div>
           </li>
         ))}
@@ -75,7 +84,10 @@ export function ValuesCarousel() {
             {values.map((value, index) => (
               <span
                 key={value.name}
-                className={cn("size-1.5 rounded-full bg-border", index === current && "bg-primary")}
+                className={cn(
+                  "size-1.5 rounded-full bg-border",
+                  index === current && "bg-primary",
+                )}
               />
             ))}
           </div>

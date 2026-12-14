@@ -27,7 +27,7 @@ src/
     ui/               # shadcn/ui 원본 컴포넌트 (button, card, input, label). 직접 고치기보다 감싸서 써요
     layout/           # site-header, mobile-menu, site-footer
     sections/         # 섹션 1개 = 파일 1개 (hero, problem, values, flow, benefits, final-cta)
-    shared/           # 여러 섹션이 같이 쓰는 컴포넌트 (section 래퍼, email-signup-form, info-card, value-card, values-carousel, value-icon)
+    shared/           # 여러 섹션이 같이 쓰는 컴포넌트 (section 래퍼, email-signup-form, info-card, value-card, values-carousel, value-icon, hero-art, leaf-mark)
   lib/
     content.ts        # 모든 문구와 데이터. 문구 수정은 여기서만
     utils.ts          # cn() 헬퍼
@@ -49,7 +49,8 @@ src/
 - 따뜻하고 차분한 톤. 배경은 오프화이트 `#FAF9F6`.
 - 색·모서리·글꼴은 기존 Nadaum 앱(nadaum-app)과 맞춰요: 네이비 #263D52 글자·버튼, 세이지 포인트, 카드 모서리 20px, 버튼·입력칸 14px, 누르는 곳 최소 48px.
 - 가치 카드 제목은 한글 발음(예: 에이전시)을 크게, 그 밑에 영어 이름 · 뜻풀이(예: Agency · 내 뜻대로 산다)를 작게 써요.
-- 가치 아이콘(value-icon)은 앱의 선 아이콘을 그대로 옮긴 것이라, 그 안의 색 코드는 예외로 둬요.
+- 화면 분위기는 앱 홈 화면처럼: 기울인 영어 한 줄(A Little Closer to Myself), 왼쪽 정렬, 새싹 그림(hero-art), 섹션 제목 앞 잎 표시(leaf-mark), 가치 카드는 초록·살구색 번갈아, 그림자 없이 평평하게.
+- 가치 아이콘(value-icon)과 새싹 그림(hero-art)은 앱 그림을 그대로 옮긴 것이라, 그 안의 색 코드는 예외로 둬요.
 - 색은 `globals.css`의 변수(`bg-background`, `text-muted-foreground`, `bg-primary` 등)만 쓰고, 컴포넌트에 색 코드를 직접 쓰지 않아요.
 - 섹션 여백과 제목은 `shared/section.tsx`로 통일해요.
 - 모서리는 `rounded-xl`(카드), 버튼은 shadcn 기본값.

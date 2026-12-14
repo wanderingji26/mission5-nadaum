@@ -9,7 +9,6 @@ export function BenefitsSection() {
       id="benefits"
       title={benefitsSection.title}
       description={benefitsSection.description}
-      className="bg-secondary/50"
     >
       <ul className="grid gap-4 md:grid-cols-3">
         {benefits.map((benefit) => (

@@ -30,6 +30,7 @@
   --terracotta: #b96a51;
   --terracotta-tint: #f6e9e3;
   --sun: #f2d78f;
+  --terracotta-text: #8a4a35;
 }
 
 @theme inline {
@@ -60,6 +61,8 @@
   --color-sage-deep: var(--sage-deep);
   --color-terracotta: var(--terracotta);
   --color-terracotta-tint: var(--terracotta-tint);
+  --color-terracotta-text: var(--terracotta-text);
+  --font-serif: "Cormorant Garamond", Georgia, serif;
 }
 
 @layer base {
