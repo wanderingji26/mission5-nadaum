@@ -49,9 +49,9 @@ export function ValuesCarousel() {
           >
             <div className="flex h-full flex-col gap-2 rounded-xl border bg-card p-6">
               <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent text-foreground"><ValueIcon name={value.name} className="size-6" /></span>
-              <p className="mt-2 text-xl font-semibold">{value.name}</p>
+              <p className="mt-2 text-xl font-semibold">{value.label}</p>
               <p className="text-sm text-muted-foreground">
-                {value.label} · {value.summary}
+                {value.name} · {value.summary}
               </p>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{value.description}</p>
             </div>

@@ -23,9 +23,9 @@ export function ValueCard({ name, label, summary, description }: ValueCardData) 
         <span className="flex items-start gap-4">
           <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent text-foreground"><ValueIcon name={name} className="size-6" /></span>
           <span className="flex flex-col gap-1">
-          <span className="text-lg font-semibold">{name}</span>
+          <span className="text-lg font-semibold">{label}</span>
           <span className="text-sm text-muted-foreground">
-            {label} · {summary}
+            {name} · {summary}
           </span>
           </span>
         </span>
