@@ -24,9 +24,9 @@ src/
     globals.css       # 디자인 토큰(색, 모서리), Tailwind 테마
   components/
     ui/               # shadcn/ui 원본 컴포넌트 (button, card, input, label). 직접 고치기보다 감싸서 써요
-    layout/           # site-header, site-footer
+    layout/           # site-header, mobile-menu, site-footer
     sections/         # 섹션 1개 = 파일 1개 (hero, problem, values, flow, benefits, final-cta)
-    shared/           # 여러 섹션이 같이 쓰는 컴포넌트 (section 래퍼, email-signup-form)
+    shared/           # 여러 섹션이 같이 쓰는 컴포넌트 (section 래퍼, email-signup-form, info-card, value-card)
   lib/
     content.ts        # 모든 문구와 데이터. 문구 수정은 여기서만
     utils.ts          # cn() 헬퍼
@@ -55,7 +55,7 @@ src/
 - 사용자는 코딩 입문 단계예요. 바꾼 내용을 쉬운 한국어로 짧게 설명해 주세요.
 - 한 번에 섹션 하나씩 작업하고, 끝나면 `npm run build`와 `npm run lint`로 확인해요.
 - 문구는 `lib/content.ts`에만 두고 컴포넌트에 하드코딩하지 않아요.
-- 클라이언트 동작이 필요한 컴포넌트에만 `"use client"`를 붙여요 (지금은 email-signup-form, label).
+- 클라이언트 동작이 필요한 컴포넌트에만 `"use client"`를 붙여요 (지금은 email-signup-form, value-card, mobile-menu, label).
 - 버튼은 동작(`<button>`), 이동은 링크(`<a>`/`Link`)로 구분해요. 이동 버튼은 `<Button asChild><a/></Button>`.
 - 이미지에는 항상 의미 있는 `alt`를 넣어요.
 - AI가 만든 코드는 화면에서 직접 확인하고 기획안과 다른 부분을 고쳐요.
@@ -69,21 +69,21 @@ src/
 - [x] shadcn/ui + Tailwind CSS 적용
 - [x] CLAUDE.md 작성
 ### 3. 화면 구현
-- [ ] 섹션별 컴포넌트 구현 (뼈대만 있음)
-- [ ] 버튼·카드 등 반복 UI를 재사용 컴포넌트로 (value-card 등)
-- [ ] 색·타이포·여백·모서리 일관 적용
+- [x] 섹션별 컴포넌트 구현 (8개 섹션, 문구는 content.ts)
+- [x] 버튼·카드 등 반복 UI를 재사용 컴포넌트로 (info-card, value-card, email-signup-form)
+- [x] 색·타이포·여백·모서리 일관 적용 (globals.css 변수, section 래퍼, rounded-xl)
 - [ ] (Figma 시안이 생기면) 시안과 비교해 보정
 ### 4. 반응형과 인터랙션
-- [ ] 모바일·데스크톱에서 잘리거나 겹치지 않음
-- [ ] 필수 인터랙션: 이메일 폼 형식 확인 + 완료 메시지
-- [ ] 선택: 가치 카드 펼치기, 부드러운 스크롤(적용됨: `scroll-behavior: smooth`), 모바일 메뉴
+- [ ] 모바일·데스크톱에서 잘리거나 겹치지 않음 (반응형 클래스 적용, 실제 화면 확인은 남음)
+- [x] 필수 인터랙션: 이메일 폼 형식 확인 + 완료 메시지
+- [x] 선택: 가치 카드 펼치기, 부드러운 스크롤(`scroll-behavior: smooth`), 모바일 메뉴
 ### 5. 품질 점검
-- [ ] 이미지 alt, 버튼/링크 구분
+- [x] 이미지 alt, 버튼/링크 구분 (지금은 이미지 없음, 아이콘은 aria-hidden)
 - [x] 페이지 제목·설명 메타데이터 (기본값)
 - [ ] 깨진 링크, 누락 이미지, 콘솔 에러 없음
 - [ ] 모바일·데스크톱에서 CTA까지 흐름 직접 점검
 ### 6. 배포
-- [ ] GitHub 공개 저장소
+- [x] GitHub 공개 저장소 (wanderingji26/mission5-nadaum)
 - [ ] Vercel 배포, 재배포 흐름 확인
 - [ ] README: 서비스 소개, 기술 스택, 구현한 인터랙션, 배포 URL
 ### 심화 (선택)
