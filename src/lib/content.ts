@@ -96,19 +96,73 @@ export type ValueCard = {
 
 export const valuesSection = {
   title: "나에게 중요한 가치를 찾아요",
-  description:
-    "수지 웰치가 정리한 15가지 핵심 가치 중 6가지를 먼저 소개해요. 카드를 눌러 설명을 열어 보세요.",
-  more: "그 밖에 Radius, Familycentrism, Non Sibi, Luminance, Workcentrism, Affluence, Beholderism, Place, Cosmos까지 모두 15가지예요.",
+  description: "수지 웰치가 정리한 15가지 핵심 가치예요. 카드를 눌러 설명을 열어 보세요.",
 };
 
-// 15가지 중 대표 6개. 개수를 바꾸려면 이 배열만 고치면 돼요.
+// 수지 웰치의 15가지 핵심 가치 (책에 나온 순서)
 export const values: ValueCard[] = [
+  {
+    name: "Radius",
+    label: "레이디어스",
+    summary: "세상을 바꾸고 싶은 마음",
+    description:
+      "사회와 문화에 좋은 영향력을 넓히고 싶은 가치예요. 내 일이 더 많은 사람에게 닿을 때 의미를 느껴요.",
+  },
+  {
+    name: "Scope",
+    label: "스코프",
+    summary: "새로운 자극을 향한 열망",
+    description:
+      "새로운 경험과 배움, 도전에서 에너지를 얻어요. 예측 가능한 하루보다 넓고 풍부한 삶을 원해요.",
+  },
+  {
+    name: "Familycentrism",
+    label: "패밀리센트리즘",
+    summary: "삶의 중력은 가족",
+    description:
+      "가족이 삶의 중심이에요. 중요한 결정을 할 때 가족과 함께하는 시간과 관계를 가장 먼저 생각해요.",
+  },
+  {
+    name: "Non Sibi",
+    label: "논 시비",
+    summary: "나보다 타인을 위해",
+    description:
+      "라틴어로 '나 자신을 위해서가 아니라'라는 뜻이에요. 다른 사람을 돕고 헌신할 때 보람을 느껴요.",
+  },
+  {
+    name: "Luminance",
+    label: "루미넌스",
+    summary: "빛나는 인정과 명성",
+    description:
+      "많은 사람에게 알려지고 인정받고 싶은 마음이에요. 스포트라이트 아래에서 힘을 얻어요.",
+  },
   {
     name: "Agency",
     label: "에이전시",
     summary: "내 뜻대로 산다",
     description:
       "내 삶의 방향을 스스로 정하고 싶은 마음이에요. 누가 시키는 대로가 아니라, 내가 고른 방식으로 일하고 살 때 힘이 나요.",
+  },
+  {
+    name: "Achievement",
+    label: "어치브먼트",
+    summary: "정상을 향한 갈증",
+    description:
+      "눈에 보이는 성과와 성공을 이루고 싶은 마음이에요. 목표를 세우고 결과로 인정받을 때 동기가 커져요.",
+  },
+  {
+    name: "Workcentrism",
+    label: "워크센트리즘",
+    summary: "일이 곧 삶",
+    description:
+      "일에서 정체성과 즐거움을 찾아요. 몰입할 수 있는 일이 있을 때 하루가 가장 충실하다고 느껴요.",
+  },
+  {
+    name: "Affluence",
+    label: "어플루언스",
+    summary: "원하는 만큼의 풍요",
+    description:
+      "경제적 여유를 중요하게 여기는 가치예요. 사람마다 만족하는 수준이 다르고, 내 기준을 아는 것이 중요해요.",
   },
   {
     name: "Eudemonia",
@@ -118,11 +172,11 @@ export const values: ValueCard[] = [
       "건강, 여가, 즐거움을 누리는 시간을 지키는 가치예요. 나를 챙기고 기분 좋게 만드는 일이 삶의 중심에 있어요.",
   },
   {
-    name: "Scope",
-    label: "스코프",
-    summary: "새로운 자극을 향한 열망",
+    name: "Beholderism",
+    label: "비홀더리즘",
+    summary: "보는 즐거움의 미학",
     description:
-      "새로운 경험과 배움, 도전에서 에너지를 얻어요. 예측 가능한 하루보다 넓고 풍부한 삶을 원해요.",
+      "아름다운 것에 끌리는 마음이에요. 공간, 옷차림, 사물이 어떻게 보이는지가 내 기분과 만족을 좌우해요.",
   },
   {
     name: "Voice",
@@ -139,11 +193,18 @@ export const values: ValueCard[] = [
       "사람들과 이어져 있을 때 행복을 느껴요. 모임과 공동체 안에서 느끼는 유대감이 삶을 단단하게 해 줘요.",
   },
   {
-    name: "Achievement",
-    label: "어치브먼트",
-    summary: "정상을 향한 갈증",
+    name: "Place",
+    label: "플레이스",
+    summary: "내가 사는 곳이 곧 나",
     description:
-      "눈에 보이는 성과와 성공을 이루고 싶은 마음이에요. 목표를 세우고 결과로 인정받을 때 동기가 커져요.",
+      "어디에 사는지가 삶의 질을 크게 좌우해요. 날씨, 도시, 환경이 나와 맞는 곳을 찾고 싶어요.",
+  },
+  {
+    name: "Cosmos",
+    label: "코스모스",
+    summary: "믿음의 질서",
+    description:
+      "종교나 신념처럼 나보다 큰 질서를 믿는 가치예요. 믿음이 삶의 방향을 잡아 주고 위로가 되어 줘요.",
   },
 ];
 

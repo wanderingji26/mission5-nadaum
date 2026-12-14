@@ -18,7 +18,6 @@ export function ValuesSection() {
           </li>
         ))}
       </ul>
-      <p className="mt-8 text-center text-sm text-muted-foreground text-balance">{valuesSection.more}</p>
     </Section>
   );
 }

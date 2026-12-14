@@ -69,7 +69,7 @@ src/
 - [x] shadcn/ui + Tailwind CSS 적용
 - [x] CLAUDE.md 작성
 ### 3. 화면 구현
-- [x] 섹션별 컴포넌트 구현 (8개 섹션, 문구는 content.ts)
+- [x] 섹션별 컴포넌트 구현 (8개 섹션, 가치 카드 15개, 문구는 content.ts)
 - [x] 버튼·카드 등 반복 UI를 재사용 컴포넌트로 (info-card, value-card, email-signup-form)
 - [x] 색·타이포·여백·모서리 일관 적용 (globals.css 변수, section 래퍼, rounded-xl)
 - [ ] (Figma 시안이 생기면) 시안과 비교해 보정
