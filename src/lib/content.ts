@@ -96,7 +96,10 @@ export type ValueCard = {
 
 export const valuesSection = {
   title: "나에게 중요한 가치를 찾아요",
-  description: "수지 웰치가 정리한 15가지 핵심 가치예요. 카드를 눌러 설명을 열어 보세요.",
+  description: "수지 웰치가 정리한 15가지 핵심 가치를 하나씩 살펴보세요.",
+  carouselLabel: "핵심 가치 카드",
+  prev: "이전 카드",
+  next: "다음 카드",
 };
 
 // 수지 웰치의 15가지 핵심 가치 (책에 나온 순서)

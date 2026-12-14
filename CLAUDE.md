@@ -26,7 +26,7 @@ src/
     ui/               # shadcn/ui 원본 컴포넌트 (button, card, input, label). 직접 고치기보다 감싸서 써요
     layout/           # site-header, mobile-menu, site-footer
     sections/         # 섹션 1개 = 파일 1개 (hero, problem, values, flow, benefits, final-cta)
-    shared/           # 여러 섹션이 같이 쓰는 컴포넌트 (section 래퍼, email-signup-form, info-card, value-card)
+    shared/           # 여러 섹션이 같이 쓰는 컴포넌트 (section 래퍼, email-signup-form, info-card, value-card, values-carousel)
   lib/
     content.ts        # 모든 문구와 데이터. 문구 수정은 여기서만
     utils.ts          # cn() 헬퍼
@@ -55,10 +55,11 @@ src/
 - 사용자는 코딩 입문 단계예요. 바꾼 내용을 쉬운 한국어로 짧게 설명해 주세요.
 - 한 번에 섹션 하나씩 작업하고, 끝나면 `npm run build`와 `npm run lint`로 확인해요.
 - 문구는 `lib/content.ts`에만 두고 컴포넌트에 하드코딩하지 않아요.
-- 클라이언트 동작이 필요한 컴포넌트에만 `"use client"`를 붙여요 (지금은 email-signup-form, value-card, mobile-menu, label).
+- 클라이언트 동작이 필요한 컴포넌트에만 `"use client"`를 붙여요 (지금은 email-signup-form, value-card, values-carousel, mobile-menu, label).
 - 버튼은 동작(`<button>`), 이동은 링크(`<a>`/`Link`)로 구분해요. 이동 버튼은 `<Button asChild><a/></Button>`.
 - 이미지에는 항상 의미 있는 `alt`를 넣어요.
 - AI가 만든 코드는 화면에서 직접 확인하고 기획안과 다른 부분을 고쳐요.
+- 화면 배치처럼 결정할 사항이 생기면, 선택지를 이미지 시안으로 먼저 보여 주고 사용자가 고르게 해요.
 - 이메일은 미션 5에서 **저장하지 않아요** (형식 확인과 완료 메시지만). 저장은 미션 6.
 
 ## 미션 5 요구사항 체크리스트
@@ -76,7 +77,7 @@ src/
 ### 4. 반응형과 인터랙션
 - [ ] 모바일·데스크톱에서 잘리거나 겹치지 않음 (반응형 클래스 적용, 실제 화면 확인은 남음)
 - [x] 필수 인터랙션: 이메일 폼 형식 확인 + 완료 메시지
-- [x] 선택: 가치 카드 펼치기, 부드러운 스크롤(`scroll-behavior: smooth`), 모바일 메뉴
+- [x] 선택: 가치 카드 펼치기(PC), 옆으로 넘기는 가치 카드(휴대폰), 부드러운 스크롤(`scroll-behavior: smooth`), 모바일 메뉴
 ### 5. 품질 점검
 - [x] 이미지 alt, 버튼/링크 구분 (지금은 이미지 없음, 아이콘은 aria-hidden)
 - [x] 페이지 제목·설명 메타데이터 (기본값)
