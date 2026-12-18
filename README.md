@@ -2,7 +2,8 @@
 
 나답게 사는 기준을 세우고, 매일 그 기준으로 하루를 돌아보는 앱 **Nadaum**의 소개 페이지예요. (코드잇 스프린트 미션 5)
 
-- 배포 URL: (배포 후 추가)
+- 배포 URL: https://mission-nadaum.vercel.app
+- GitHub: https://github.com/wanderingji26/mission5-nadaum
 
 ## 기술 스택
 - Next.js (App Router), TypeScript
